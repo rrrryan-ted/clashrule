@@ -1,0 +1,76 @@
+# 本地/局域网地址
+# 参考：https://en.wikipedia.org/wiki/Reserved_IP_addresses
+
+# 本地/局域网地址
++.lan
++.local
++.localhost
++.ip6-loopback
++.ip6-localhost
+
+# Router managed 路由器管理域名
+instant.arubanetworks.com
+setmeup.arubanetworks.com
+router.asus.com
+www.asusrouter.com
++.hiwifi.com
++.leike.cc
++.miwifi.com
++.my.router
++.p.to
++.peiluyou.com
++.phicomm.me
++.router.ctc
++.routerlogin.com
++.tendawifi.com
++.zte.home
++.tplogin.cn
++.wifi.cmcc
+
+# Tools
++.naura.com
++.bmmmd.com
++.aspose.app
++.1panel.live
++.vumstar.com
++.chiphell.com
++.koolcenter.com
++.aliyundrive.cloud
+
+# Local Life
+cable.auth.com
+cable.ua5v.com
++.kxkj.vip
++.fcwy.xyz
++.eslink.cc
++.eslink.com
++.tzfile.com
++.hetushu.com
++.ydyy120.com
++.yandaco.com
++.zizhuxitong.com
+
+# Work
++.jczh.com
++.ycdli.com
++.pingan.com
++.sunits.com
++.cdt-ec.com
++.ronglian.com
++.isshuafang.com
++.baishibiaoju.com
++.powerbeijing-eshop.com
+
+# ClouDNS
+ipv4.cloudns.net
+
+# macOS地图app直连补充
++.ls.apple.com
++.akadns.net
++.akamaiedge.net
++.akamai.net
++.akamaitechnologies.com
+
+# iperf3 测试直连 IP
++.twp.ipp.rest
++.newtw.ipp.rest

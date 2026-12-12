@@ -1,0 +1,232 @@
+# ==========================================
+# 纯净版 AI 专属分流规则 (AI.list)
+# 核对日期：2026-12-12
+# 格式：Mihomo classical / text
+#
+# 原则：
+# 1. 只使用明确域名，不使用宽泛 DOMAIN-KEYWORD
+# 2. 不包含 Google AI 网页、API 和公共 Google 服务
+# 3. 不包含公共验证、登录、支付、统计及通用 CDN 后缀
+# 4. 专属 CDN / 存储主机使用 DOMAIN 精确匹配
+# 5. 国内及可选服务默认注释，按实际需求启用
+#
+# 注意：
+# 本文件不填写策略组名称，不使用 payload:
+# ==========================================
+
+# 1. OpenAI (ChatGPT / Codex / Sora / API)
++.openai.com
++.chatgpt.com
++.chat.com
++.oaistatic.com
++.oaistatsig.com
++.oaiusercontent.com
++.sora.com
+cdn.openaimerge.com
+openaiapi-site.azureedge.net
+openaiassets.blob.core.windows.net
+openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+openaicom.imgix.net
+openaicomproductionae4b.blob.core.windows.net
+production-openaicom-storage.azureedge.net
+openai.com.cdn.cloudflare.net
++.chatgpt.livekit.cloud
+
+# 2. Anthropic (Claude / Claude Code / API / MCP)
++.anthropic.com
++.claude.ai
++.claude.com
++.claudeusercontent.com
++.claudemcpclient.com
++.claudemcpcontent.com
++.clau.de
+servd-anthropic-website.b-cdn.net
+
+# 3. Microsoft Copilot / GitHub Copilot
++.copilot.com
++.copilot.microsoft.com
++.copilot.cloud.microsoft
++.githubcopilot.com
+copilot-proxy.githubusercontent.com
+copilot-workspace.githubnext.com
+copilotprodattachments.blob.core.windows.net
+sydney.bing.com
+
+# 4. 编程与开发辅助 AI
+# Cursor
++.cursor.com
++.cursor.sh
++.cursorapi.com
++.cursor-cdn.com
+
+# Windsurf / Codeium
++.windsurf.com
++.windsurf.build
++.windsurf.ai
++.codeium.com
++.codeiumdata.com
+
+# v0 / Bolt / Lovable
++.v0.app
++.v0.dev
++.bolt.new
++.lovable.dev
+
+# JetBrains AI
++.grazie.ai
++.grazie.aws.intellij.net
++.jetbrains.ai
+
+# Devin / CodeRabbit / Kiro / Qoder
++.devin.ai
++.coderabbit.ai
+coderabbit.gallery.vsassets.io
++.kiro.dev
++.qoder.com
+
+# Tabnine / Cline / Replit
++.tabnine.com
++.cline.bot
++.replit.com
+
+# 5. AI 搜索、聚合与 Agent 平台
+# Perplexity
++.perplexity.ai
++.perplexity.com
++.pplx.ai
+ppl-ai-file-upload.s3.amazonaws.com
+pplx-res.cloudinary.com
+
+# Poe / OpenRouter
++.poe.com
++.poecdn.net
++.openrouter.ai
+
+# Coze / Dify / Genspark / Manus
++.coze.com
++.dify.ai
++.difyai.com
++.genspark.ai
++.manus.im
++.manuscdn.com
+
+# 其他独立 AI 平台
++.arena.ai
++.duck.ai
++.youmind.com
++.youmind.ai
++.youmind.site
+
+# AI 伴侣/角色聊天
++.character.ai
++.replika.com
+# You.com（已转型 B2B 搜索与推理 API）
++.you.com
+
+# 6. 独立大模型与推理平台
+# Grok / xAI
++.grok.com
++.x.ai
++.grok.x.com
+
+# Meta / Mistral / Groq / Cerebras / Cohere
++.muse.ai
++.meta.ai
++.metaaivm.com
++.llama.meta.com
++.mistral.ai
++.groq.com
++.cerebras.ai
++.cohere.com
++.cohere.ai
+
+# 推理聚合平台
++.chutes.ai
+
+# 推理云平台
++.together.ai
++.together.xyz
++.fireworks.ai
++.replicate.com
++.fal.ai
++.deepinfra.com
++.bfl.ai
++.grokipedia.com
+
+# 7. 模型社区、客户端与云算力
+# 以下部分可能产生较大的模型下载流量
++.huggingface.co
++.hf.co
++.hf.space
++.lmstudio.ai
++.ollama.com
++.coreweave.com
+
+# 8. AI 视频、生图、音乐与语音
++.midjourney.com
++.suno.com
++.suno.ai
++.udio.com
++.elevenlabs.io
++.elevenlabs.com
++.lumaai.com
++.runwayml.com
++.pika.art
++.civitai.com
++.klingai.com
++.clipdrop.co
++.openart.ai
++.lovart.ai
++.tripo3d.ai
+
+# 图像/视频生成
++.ideogram.ai
++.recraft.ai
++.krea.ai
++.leonardo.ai
++.playgroundai.com
++.playground.com
++.heygen.com
++.synthesia.io
++.vidu.com
++.vidu.cn
++.gamma.app
+
+# 9. 国内厂商及出海产品：按需启用
+# 如果需要海外节点访问，删除对应行开头的 "# "
+# 如果需要直连，将规则放入单独的 Direct 规则集
+
++.deepseek.com
++.doubao.com
++.hailuo.ai
++.kimi.com
++.minimax.io
++.trae.ai
++.qwen.ai
++.qianwen.com
+
+# Dola / Cici：有使用需求时启用
++.dola.com
++.cici.com
++.ciciai.com
+#DOMAIN-SUFFIX,ciciaicdn.com
+
+# 智谱 AI
++.zhipuai.cn
++.z.ai
++.bigmodel.cn
++.chatglm.cn
+# Moonshot AI
++.moonshot.ai
++.kimi.ai
++.moonshot.cn
+# 腾讯元宝 / 百度文心 / 即梦 / 星火
+yuanbao.tencent.com
+yiyan.baidu.com
+wenxin.baidu.com
+ernie.baidu.com
+jimeng.jianying.com
+xinghuo.xfyun.cn
+
+# 10. 独立 ai.com 平台：不是 OpenAI
++.ai.com

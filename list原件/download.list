@@ -1,0 +1,55 @@
+# ==========================================
+# Download & P2P Direct Rules (Win + macOS)
+# ==========================================
+
+# --- CLI / Download Managers ---
+PROCESS-NAME,aria2c
+PROCESS-NAME,aria2c.exe
+PROCESS-NAME,Motrix
+PROCESS-NAME,Motrix.exe
+PROCESS-NAME,fdm
+PROCESS-NAME,fdm.exe
+PROCESS-NAME,Free Download Manager
+PROCESS-NAME,Folx
+PROCESS-NAME,Folx.exe
+PROCESS-NAME,NetTransport
+PROCESS-NAME,NetTransport.exe
+PROCESS-NAME,NeatDownloadManager
+PROCESS-NAME,NeatDM.exe
+
+# --- BitTorrent / PT Clients ---
+PROCESS-NAME,Transmission
+PROCESS-NAME,Transmission.exe
+PROCESS-NAME,qbittorrent
+PROCESS-NAME,qbittorrent.exe
+PROCESS-NAME,uTorrent
+PROCESS-NAME,uTorrent.exe
+PROCESS-NAME,WebTorrent
+PROCESS-NAME,WebTorrent.exe
+PROCESS-NAME,WebTorrent Helper
+PROCESS-NAME,WebTorrent Helper.exe
+
+# --- Cloud Drives (按需开启，避免部分海外节点加速失效) ---
+PROCESS-NAME,baidunetdisk
+PROCESS-NAME,baidunetdisk.exe
+PROCESS-NAME,BaiduNetdisk_mac
+PROCESS-NAME,Weiyun
+PROCESS-NAME,Weiyun.exe
+PROCESS-NAME,Thunder
+PROCESS-NAME,Thunder.exe
+PROCESS-NAME,DownloadService.exe
+PROCESS-NAME,XLLiveUD
+
+# --- Domain / Keyword (轻量、高性能，优先于 URL-REGEX) ---
+DOMAIN-KEYWORD,aria2
+DOMAIN-KEYWORD,torrent
+DOMAIN-KEYWORD,tracker
+DOMAIN-SUFFIX,xboxlive.com
+DOMAIN-SUFFIX,xboxlive.cn
+
+# --- Game Launchers ---
+PROCESS-NAME,launcher.exe
+PROCESS-NAME,EpicGamesLauncher
+PROCESS-NAME,EpicGamesLauncher.exe
+PROCESS-NAME,steam
+PROCESS-NAME,steam.exe
