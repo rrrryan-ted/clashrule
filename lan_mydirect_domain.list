@@ -74,3 +74,9 @@ ipv4.cloudns.net
 # iperf3 测试直连 IP
 +.twp.ipp.rest
 +.newtw.ipp.rest
+
+# Microsoft Store / Windows Update 直连
++.microsoft.com
++.s-microsoft.com
++.windowsupdate.com
++.windows.net
