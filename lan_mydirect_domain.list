@@ -84,3 +84,6 @@ ipv4.cloudns.net
 +.microsoftonline.com
 +.msauth.net
 +.msftauth.net
+
+# Naranja VM manager 直连
++.vmmanager.tech
